@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E"><nets>
+  <net code="12" name="/analog/VREF"><node ref="U3" pin="2"/><node ref="C7" pin="1"/></net>
+  <net code="25" name="/analog/OUT"><node ref="TP5" pin="1"/><node ref="U2" pin="3"/></net>
+</nets></export>

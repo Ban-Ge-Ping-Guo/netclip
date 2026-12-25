@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Netclip · 原理图裁片</title><link rel="stylesheet" href="style.css"><link rel="icon" href="data:,"></head>
+<body><header><i>⌗</i><strong>Netclip</strong><span>原理图裁片</span><div class="spacer"></div><button id="reset">示例</button><button id="share">保存清单</button><button class="primary" id="png">导出带索引的 PNG ↓</button></header>
+<main><div class="grid"><section class="stack"><div class="row"><div><div class="kicker">Sheet / Review</div><h1>框住局部，留住去向</h1></div><div class="spacer"></div>
+<label class="button">导入 PNG / SVG<input id="photo" type="file" hidden accept=".png,.svg,.jpg,.jpeg"></label></div>
+<div class="box stack"><div class="row"><button id="crop" class="primary">拖动裁框</button><button id="mark">沿线点选</button><span class="spacer"></span><small id="status"></small></div>
+<canvas id="page" aria-label="原图与裁框"></canvas><div id="error" role="alert"></div><div class="row" id="coords"></div><small>导入图片后沿导线点选至少两个顶点，绑定网表或手工命名，再切到裁框。图像本身不提供电气连接信息。</small></div>
+<details class="box"><summary>预览导出的裁片</summary><canvas id="output"></canvas></details></section>
+<aside class="stack"><div class="box stack"><div class="row"><h2>切到的网络</h2><span class="spacer"></span><code id="total"></code></div><div id="hits"></div><small>仅显示明确提供的同网端点，无法判断端点位于框内还是框外。空白表示未确认。</small></div>
+<div class="box stack"><h2>标注导线</h2><label class="button">读取 KiCad XML 网表<input type="file" accept=".xml" id="xml" hidden></label>
+<select id="nets" aria-label="选择网表条目"><option value="">手动命名 · 端点待确认</option></select><input id="name" placeholder="网络名，例如 VREF" maxlength="90">
+<div class="row"><button id="pop">撤销一点</button><button id="add" class="primary">加入本页</button><button id="undo">移除末线</button></div>
+<div class="row"><button id="save">导出标注</button><label class="button">打开标注<input type="file" id="json" accept=".json" hidden></label></div></div></aside></div></main><footer>图片与标注分别保存，重新加载时请核对尺寸与版本。编号密集时建议缩小裁框。</footer>
+<script src="src/clip.js"></script>
+<script src="src/draw.js"></script>
+<script src="src/app.js"></script>
+</body></html>
