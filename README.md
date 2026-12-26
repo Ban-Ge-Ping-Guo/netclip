@@ -1,5 +1,7 @@
 # Netclip
 
+After downloading and extracting the repository, open the [new workspace](studio/index.html) in your browser. Expand the crop to include the entire drawing and check the count of boundary crossings. The [original interface](index.html) and [architecture diagram](studio/architecture.html) also open locally.
+
 [中文说明](README.zh-CN.md) · A schematic cropper that keeps a numbered index of wires crossing its boundary. Use it to attach a focused design review image, point at a reference network or hand off an annotated sheet to a colleague.
 
 ![netclip in the browser](docs/preview.jpg)

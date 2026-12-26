@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>原理图裁片 · 标注与出图</title><link rel="stylesheet" href="style.css"><body><header><h1>原理图裁片</h1><small>NETCLIP　/　04</small><div class="flex"></div>
+<button data-do="file:image">打开图片</button><button data-do="file:xml">导入网表</button><button data-do="file:json">加载标注</button><button data-do="save">保存标注</button><button data-do="reset">示例图纸</button>
+<input hidden type="file" id="image" accept="image/png,image/jpeg,image/svg+xml"><input hidden type="file" id="xml" accept=".xml"><input hidden type="file" id="json" accept=".json"></header>
+<main><div class="stage"><div class="row apart"><div id="tools" class="row"></div><div id="view" class="row"></div></div>
+<svg id="art" viewBox="0 0 1130 740"></svg><div class="row apart"><span class="hint" id="guide"></span><div class="row"><button data-do="undo">↶ 撤销</button><button data-do="redo">重做</button></div></div></div>
+<aside><div id="side"></div><section><div class="row apart"><h2>出框索引</h2><b id="count"></b></div><div id="entries"></div></section><div id="export" class="row"><button data-do="preview">预览</button><button data-do="edges">清单</button><button data-do="png" class="main flex">导出 PNG ↓</button></div></aside></main>
+<footer><span id="summary"></span><span>同网端点按网表绑定，具体位置需结合原图确认。</span></footer><dialog></dialog><div id="toast" role="status"></div><script src="../src/clip.js"></script><script src="draw.js"></script><script src="kit.js"></script><script src="app.js"></script></body></html>

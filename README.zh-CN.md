@@ -1,5 +1,7 @@
 # Netclip · 原理图裁片
 
+下载并解压完整仓库后，用浏览器在本地打开[新版工作区](studio/index.html)。把裁框扩大到整张图，查看跨界交点计数。也可打开[原版界面](index.html)或在本地查看[架构图](studio/architecture.html)。
+
 [English](README.md)　给局部原理图的每个出框位置一个序号，随图附上网络名和明确绑定的同网端点，方便小组评审、故障单和实验讲解。
 
 ![netclip in the browser](docs/preview.jpg)
